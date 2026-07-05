@@ -10,20 +10,13 @@ import org.springframework.web.bind.annotation.*;
 
 import java.util.List;
 
-/**
- * @Author 范佳兴
- * @date 2025/2/6 14:19
- */
+
 @RequiredArgsConstructor
 @RestController
 @RequestMapping("/university/university")
 public class UniversityController extends BaseController {
     private final UniversityService universityService;
 
-    /**
-     * 获取所有高校列表
-     * @return 高校列表
-     */
     @GetMapping("/listAll")
     public TableDataInfo listAllUniversities(University university) {
         startPage();

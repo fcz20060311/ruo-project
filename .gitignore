@@ -45,3 +45,19 @@ nbdist/
 !*/build/*.java
 !*/build/*.html
 !*/build/*.xml
+
+### Node ###
+node_modules/
+dist/
+
+### Logs ###
+logs/
+
+### OS ###
+.DS_Store
+Thumbs.db
+
+### Env ###
+*.local
+.env
+

@@ -87,6 +87,20 @@ export const constantRoutes = [
         meta: { title: '个人中心', icon: 'user' }
       }
     ]
+  },
+  {
+    path: '/university',
+    component: Layout,
+    redirect: 'noredirect',
+    meta: { title: '院校信息', icon: 'education' },
+    children: [
+      {
+        path: 'aiRecommendation',
+        component: () => import('@/views/university/aiRecommendation/index'),
+        name: 'AiRecommendation',
+        meta: { title: 'AI 智能推荐', icon: 'skill' }
+      }
+    ]
   }
 ]
 

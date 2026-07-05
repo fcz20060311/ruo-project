@@ -11,40 +11,28 @@ import lombok.ToString;
 
 import java.io.Serializable;
 
-/**
- * @Author 范佳兴
- * @date 2025/2/6 9:44
- */
 @TableName("cers_university")
 @Getter
 @Setter
 @ToString
 @RequiredArgsConstructor
 public class University implements Serializable {
-    /**
-     * 高校ID，主键，自增
-     */
+
+    //告诉MyBatis:这是主键，数据库自动递增
+    //高校ID
     @TableId(type = IdType.AUTO)
     private Long universityId;
 
-    /**
-     * 高校名称
-     */
+    //高校名称
     private String universityName;
 
-    /**
-     * 所在省份
-     */
+    //高校所省份
     private String location;
 
-    /**
-     * 高校排名
-     */
+    //高校的ranking
     private Integer ranking;
 
-    /**
-     * 高校类型（如理工、综合、医学等）
-     */
+    //高校类型
     private String type;
 
     /**

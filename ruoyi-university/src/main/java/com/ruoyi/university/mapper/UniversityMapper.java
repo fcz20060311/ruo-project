@@ -5,10 +5,6 @@ import org.apache.ibatis.annotations.Mapper;
 
 import java.util.List;
 
-/**
- * @Author 范佳兴
- * @date 2025/2/6 9:50
- */
 @Mapper
 public interface UniversityMapper {
     /**

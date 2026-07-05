@@ -123,6 +123,13 @@ swagger:
   # 请求前缀
   pathMapping: /dev-api
 
+# AI配置 (DeepSeek)
+ai:
+  deepseek:
+    api-url: https://api.deepseek.com/v1/chat/completions
+    api-key: sk-757783c9816b4fa4800c7cb2cdcd5cbf
+    model: deepseek-chat
+
 # 防止XSS攻击
 xss:
   # 过滤开关
